@@ -5,7 +5,9 @@ import AppWindow from '../components/AppWindow.jsx';
 import { Claude, OpenAI } from '../components/Brands.jsx';
 import Button from '../components/Button.jsx';
 import Who from '../components/Who.jsx';
+import GitHubIcon from '../components/GitHubIcon.jsx';
 import startDither from '../effects/dither.js';
+import { GITHUB_URL } from '../lib/links.js';
 
 /* The inbox as the app opens it, rail folded: what teammates sent and what agents finished, in
    one list. Each sender is a face or an engine's mark and a name, so the rows stay quiet. The
@@ -62,6 +64,7 @@ export default function Hero() {
         <p className="sub rv d1">The messaging app built for teams that work with agents.</p>
         <div className="cta rv d2">
           <Button href="/download"><AppleIcon />Download for Mac</Button>
+          <Button tone="glass" href={GITHUB_URL}><GitHubIcon />Star on GitHub</Button>
         </div>
       </div>
       <div className="wrap hshot rv d3" aria-hidden="true"><HeroInbox /></div>

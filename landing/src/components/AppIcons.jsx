@@ -21,3 +21,14 @@ export const IcDoc = () => <svg viewBox="0 0 16 16" {...L} strokeWidth="1.2"><pa
 export const IcCloud = () => <svg viewBox="2 5 21 15" {...L} strokeWidth="1.6"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" /></svg>;
 export const IcRepeat = () => <svg viewBox="0 0 16 16" {...L} strokeWidth="1.3"><path d="M3 7a4.5 4.5 0 0 1 8-2.8M13 9a4.5 4.5 0 0 1-8 2.8" /><path d="M11.5 1.8v2.6H8.9M4.5 14.2v-2.6h2.6" /></svg>;
 export const IcClip = () => <svg viewBox="0 0 24 24" {...L} strokeWidth="1.4"><path d="m20 11-8.5 8.5a5 5 0 0 1-7-7L13 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L14 7" /></svg>;
+
+/* the app's mark: nine dots, the top right one in the accent */
+export function AppMark() {
+  const dots = [[21, 21], [50, 21], [21, 50], [50, 50], [79, 50], [21, 79], [50, 79], [79, 79]];
+  return (
+    <svg viewBox="10 10 80 80" aria-hidden="true">
+      {dots.map(([x, y]) => <circle key={x + '-' + y} cx={x} cy={y} r="10.5" fill="currentColor" fillOpacity=".38" />)}
+      <circle cx="79" cy="21" r="10.5" fill="#ee6018" />
+    </svg>
+  );
+}

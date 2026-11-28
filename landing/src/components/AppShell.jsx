@@ -1,5 +1,4 @@
-import Mark from './Mark.jsx';
-import { IcBack, IcFile, IcFilters, IcFwd, IcHome, IcInbox, IcLink, IcPen, IcSearch, IcSend, IcSliders } from './AppIcons.jsx';
+import { AppMark, IcBack, IcFile, IcFilters, IcFwd, IcHome, IcInbox, IcLink, IcPen, IcSearch, IcSend, IcSliders } from './AppIcons.jsx';
 
 /* The app's frame: the icon rail on the left (Inbox lit, with its unread dot) and the
    bordered page beside it. As in renderer/src/components/WorkspaceNavigation.tsx. */
@@ -7,7 +6,7 @@ export default function AppShell({ children }) {
   return (
     <div className="ash">
       <nav className="arl" aria-hidden="true">
-        <span className="arm"><Mark /></span>
+        <span className="arm"><AppMark /></span>
         <i><IcSearch /></i>
         <i><IcHome /></i>
         <i className="on"><IcInbox /><b /></i>

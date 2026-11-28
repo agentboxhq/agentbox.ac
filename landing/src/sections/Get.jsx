@@ -5,6 +5,7 @@ import startStreaks from '../effects/streaks.js';
 
 /* behind the download cards: the whole section, a little brighter, fading in at the top and out at the bottom */
 const FIELD = { every: 2, alpha: 0.85, fade: f => Math.min(1, 1.5 * Math.sin(Math.PI * f)) };
+const subtitle = { marginTop: 12, fontSize: 15, lineHeight: '22px', color: 'var(--color-ink-soft)' };
 
 export default function Get() {
   const field = useRef(null);
@@ -15,6 +16,7 @@ export default function Get() {
       <canvas ref={field} className="field" aria-hidden="true" />
       <div className="wrap" style={{ textAlign: 'center' }}>
         <h2 className="h2 rv">Get Agentbox for Mac or Linux.</h2>
+        <p className="rv d1" style={subtitle}>Free and open source. Runs on your machine.</p>
       </div>
       <div className="wrap gg rv d2">
         <div className="gk glassy">
