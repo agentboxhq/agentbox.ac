@@ -869,3 +869,24 @@ section:not(.run) .shot *{animation-play-state:paused!important}
 }
 .thv .thw{margin-top:30px}
 @media (max-width:899px){.thv>.thr{align-self:stretch}.thr>.thb{width:100%}}
+
+/* ---------- dark, the page as it ships: the inbox messages and the hand-off cards were drawn for light
+   (white washes, ink-blue hairlines); here they take the dark glass of the rest of the page ---------- */
+:root:not([data-theme="light"]) .ibo span,:root:not([data-theme="light"]) .ibo kbd,:root:not([data-theme="light"]) .ibr kbd,:root:not([data-theme="light"]) .wkr kbd{border-color:rgba(255,255,255,.14)}
+:root:not([data-theme="light"]) .ibo span.on{background:rgba(255,255,255,.12);color:var(--color-ink)}
+:root:not([data-theme="light"]) .ibf,:root:not([data-theme="light"]) .ibr,:root:not([data-theme="light"]) .wkg,:root:not([data-theme="light"]) .wkc>span,:root:not([data-theme="light"]) .wkr{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.1)}
+:root:not([data-theme="light"]) .ibr,:root:not([data-theme="light"]) .wkr{color:var(--color-ink-soft)}
+:root:not([data-theme="light"]) .wkc em b{color:var(--color-success)}
+:root:not([data-theme="light"]) .wkph,:root:not([data-theme="light"]) .wkmb,:root:not([data-theme="light"]) .wkvh{border-color:rgba(255,255,255,.08)}
+:root:not([data-theme="light"]) .wkl+.wkl{border-color:rgba(255,255,255,.06)}
+:root:not([data-theme="light"]) .wkpg{background:rgba(255,255,255,.06);color:var(--color-ink)}
+:root:not([data-theme="light"]) .wk3 i{border-color:rgba(255,255,255,.12);background:linear-gradient(rgba(255,255,255,.06) 0 22%,transparent 22%)}
+:root:not([data-theme="light"]) .wk3 i.hot{border-color:var(--color-accent)}
+:root:not([data-theme="light"]) .wkmb b{background:var(--color-white);color:#1A1C1F}
+:root:not([data-theme="light"]) .wkdp{background:rgba(255,255,255,.07);color:var(--color-ink)}
+:root:not([data-theme="light"]) .wkdp>i{background:rgba(255,255,255,.12)}
+:root:not([data-theme="light"]) .wkd.deck .wkdp{background:linear-gradient(150deg,rgba(238,96,24,.14),rgba(238,96,24,.06))}
+:root:not([data-theme="light"]) .wkdk span{background:rgba(255,255,255,.08)}
+:root:not([data-theme="light"]) .wkdt{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.1)}
+:root:not([data-theme="light"]) .wkdt span{background:#2A2D32}
+:root:not([data-theme="light"]) .wkdm em{color:var(--color-success)}

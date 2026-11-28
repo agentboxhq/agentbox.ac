@@ -9,12 +9,11 @@ import Inbox from './sections/Inbox.jsx';
 import Plans from './sections/Plans.jsx';
 import Sync from './sections/Sync.jsx';
 import Team from './sections/Team.jsx';
-import Thesis from './sections/Thesis.jsx';
 import Topbar from './sections/Topbar.jsx';
 import Work from './sections/Work.jsx';
 
 /* The page argues one thing in order: people and agents reach you in one place (hero, inbox),
-   what a team does in it (work), why it is made for teams with agents (thesis), the team
+   what a team does in it (work), the team
    itself (team), and last where the agents come from (anywhere, any harness, the cloud). */
 export default function App() {
   // a layout effect, so the page zoom is set before any section's canvas reads it
@@ -28,7 +27,6 @@ export default function App() {
       <Hero />
       <Inbox />
       <Work />
-      <Thesis />
       <Team />
       <Sync />
       <Plans />
