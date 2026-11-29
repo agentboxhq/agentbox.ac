@@ -1,27 +1,20 @@
 # agentbox-site
 
-The website for [Agentbox](https://github.com/savannahfeder/agentbox): one inbox for a team and its agents. It is a static site. The guides, privacy and terms pages are hand-written HTML; the homepage is built from `landing/`.
+The website for [Agentbox](https://github.com/savannahfeder/agentbox). It is a static site of hand-written HTML, dark throughout.
 
 ```
-index.html          the homepage, built from landing/ (do not edit it by hand)
-landing/            the homepage's source: React and Vite, prerendered to static HTML
+index.html          the homepage
+css/site.css        the homepage's stylesheet
+js/site.js          the homepage's demos: the inbox, the board, priorities and Command K
+guides.html         the index of the guide pages
+css/guide.css       the guide pages' stylesheet
 privacy.html        privacy policy
 terms.html          terms of service
-css/guide.css       the guide pages' stylesheet
-assets/             the app icon, the link preview (og.png), and the homepage's built files
+assets/             the app icon, the logo and the link preview (og.png)
 drafts/             approved.html, the first approved layout, kept to compare against
 vercel.json         clean URLs and the /download redirect
-.vercelignore       keeps landing/ and drafts/ off the live site
+.vercelignore       keeps drafts/ off the live site
 ```
-
-## Changing the homepage
-
-```
-cd landing && npm ci && npm run build
-cp dist/index.html ../index.html && cp -R dist/assets/. ../assets/
-```
-
-`npm run dev` in `landing/` serves it with hot reload at http://localhost:4321.
 
 ## Preview locally
 
